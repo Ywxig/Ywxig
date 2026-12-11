@@ -17,19 +17,19 @@
   </a>
 </div>
 
-## 👋 Привет, я Ywxig
+## Привет, я Ywxig
 
 Пишу код, который живёт в терминале: от системных утилит и криптографических движков до Telegram-ботов и веб-панелей. Люблю низкоуровневую магию, чистую архитектуру и Linux, в котором всё работает так, как задумано.
 
-- 🔭 Сейчас развиваю **[Spark](https://github.com/Ywxig/Spark)** — локальный CLI-менеджер проектов на C++.
-- 🧠 Интересуюсь системным программированием, криптографией и автоматизацией.
-- 🐧 Рабочая среда — **Arch Linux**, терминал, Git и минимум лишнего.
-- 📍 Кишинёв, Молдова.
-- 🛠️ Собираю проекты на **C / C++**, **Python**, **Java**, **PHP** и **JavaScript**.
-- 💬 Открыт к интересным задачам и совместным проектам.
-- 📫 Связаться: **[d.zimnov@gmail.com](mailto:d.zimnov@gmail.com)**
+- Сейчас развиваю **[Spark](https://github.com/Ywxig/Spark)** — локальный CLI-менеджер проектов на C++.
+- Интересуюсь системным программированием, криптографией и автоматизацией.
+- Рабочая среда — **Arch Linux**, терминал, Git и минимум лишнего.
+- Кишинёв, Молдова.
+- Собираю проекты на **C / C++**, **Python**, **Java**, **PHP** и **JavaScript**.
+- Открыт к интересным задачам и совместным проектам.
+- Связаться: **[d.zimnov@gmail.com](mailto:d.zimnov@gmail.com)**
 
-## 🧰 Стек технологий
+## Стек технологий
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,java,php,js,html,css,bash&theme=dark&perline=9" alt="Languages" />
@@ -50,7 +50,7 @@
 | **Базы данных** | `PostgreSQL` · `SQLite` · `MySQL` |
 | **Среда** | `Arch Linux` · `Git` · `Zed` · терминал |
 
-## 🚀 Избранные проекты
+## Избранные проекты
 
 | Проект | О чём | Стек |
 | :--- | :--- | :--- |
@@ -61,7 +61,7 @@
 | [**YouLoad**](https://github.com/Ywxig/YouLoad) | Telegram-бот для загрузки видео с YouTube. | `Python` · `Docker` |
 | [**notegram**](https://github.com/Ywxig/notegram) | Бот для сохранения и обработки заметок. | `Python` |
 
-## 📊 GitHub в цифрах
+## GitHub в цифрах
 
 <div align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ywxig&theme=tokyonight" alt="Profile details" />
@@ -81,7 +81,7 @@
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ywxig&theme=tokyonight" alt="Top languages by commit" />
 </div>
 
-## 🤝 Контакты
+## Контакты
 
 <div align="center">
   <a href="mailto:d.zimnov@gmail.com">
