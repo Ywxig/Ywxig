@@ -36,7 +36,7 @@
 </div>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,arch,git,github,docker,cmake,qt,flask,postgres,sqlite,mysql,vscode&theme=dark&perline=12" alt="Tools and frameworks" />
+  <img src="https://skillicons.dev/icons?i=linux,arch,git,github,docker,cmake,qt,flask,postgres,sqlite,mysql,zed&theme=dark&perline=12" alt="Tools and frameworks" />
 </div>
 
 <br/>
@@ -47,7 +47,7 @@
 | **Backend** | `Flask` · `REST API` · `Telegram Bot API` · `Docker` |
 | **Desktop** | `Qt` · `JavaFX` · `STL` · `CMake` · `Make` |
 | **Базы данных** | `PostgreSQL` · `SQLite` · `MySQL` |
-| **Среда** | `Arch Linux` · `Git` · `VS Code` · терминал |
+| **Среда** | `Arch Linux` · `Git` · `Zed` · терминал |
 
 ## 🚀 Избранные проекты
 
