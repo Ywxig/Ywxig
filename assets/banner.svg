@@ -80,13 +80,5 @@
   <text x="68" y="151" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="86" font-weight="800" fill="url(#accent)" filter="url(#softGlow)">Ywxig</text>
   <text x="72" y="192" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="19" fill="#C9D1D9">C / C++ · Python · Java · PHP · JavaScript</text>
 
-  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">
-    <text x="72" y="238" fill="#7D8590">$ whoami</text>
-    <text x="176" y="238" fill="#00FF7F">→ kozak lord of matrix</text>
-    <rect x="428" y="224" width="9" height="17" fill="#00FF7F">
-      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
-    </rect>
-  </g>
-
   <text x="1128" y="292" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#7D8590" opacity="0.8">github.com/Ywxig</text>
 </svg>

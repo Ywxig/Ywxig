@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/Ywxig">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00FF7F&center=true&vCenter=true&width=820&lines=C+%2F+C%2B%2B+%7C+System+Programming;Python+%7C+Backend+%26+Automation;Java+%7C+Desktop+Apps;PHP+%26+JavaScript+%7C+Web;Linux+Arch+%7C+Terminal+Enjoyer;Kozak+Lord+of+Matrix" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00FF7F&center=true&vCenter=true&width=820&lines=C+%2F+C%2B%2B+%7C+System+Programming;Python+%7C+Backend+%26+Automation;Java+%7C+Desktop+Apps;PHP+%26+JavaScript+%7C+Web;Linux+Arch+%7C+Terminal+Enjoyer" alt="Typing SVG" />
   </a>
 </div>
 
@@ -36,7 +36,8 @@
 </div>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,arch,git,github,docker,cmake,qt,flask,postgres,sqlite,mysql,zed&theme=dark&perline=12" alt="Tools and frameworks" />
+  <img src="https://skillicons.dev/icons?i=linux,arch,git,github,docker,cmake,qt,flask,postgres,sqlite,mysql&theme=dark&perline=11" height="48" alt="Tools and frameworks" />
+  <img src="https://raw.githubusercontent.com/Ywxig/Ywxig/main/assets/zed.svg" height="48" alt="Zed" />
 </div>
 
 <br/>
